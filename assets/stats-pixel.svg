@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" width="800" height="170" role="img" aria-label="fjdaj0419 Pixel Stats">
+  <g shape-rendering="crispEdges">
+    <!-- Hard Ice-Blue Offset Pixel Shadow -->
+    <rect x="10" y="10" width="786" height="154" fill="#DBEAFE"/>
+    <rect x="6" y="14" width="794" height="146" fill="#DBEAFE"/>
+
+    <!-- Pure White Pixel Window Body -->
+    <rect x="4" y="4" width="786" height="154" fill="#FFFFFF"/>
+    <rect x="0" y="8" width="794" height="146" fill="#FFFFFF"/>
+
+    <!-- Stepped Navy Pixel Border -->
+    <rect x="4" y="0" width="786" height="4" fill="#1E3A8A"/>
+    <rect x="4" y="158" width="786" height="4" fill="#1E3A8A"/>
+    <rect x="0" y="4" width="4" height="154" fill="#1E3A8A"/>
+    <rect x="790" y="4" width="4" height="154" fill="#1E3A8A"/>
+    <rect x="4" y="4" width="4" height="4" fill="#1E3A8A"/>
+    <rect x="786" y="4" width="4" height="4" fill="#1E3A8A"/>
+    <rect x="4" y="154" width="4" height="4" fill="#1E3A8A"/>
+    <rect x="786" y="154" width="4" height="4" fill="#1E3A8A"/>
+
+    <!-- Title Bar Strip -->
+    <rect x="4" y="4" width="786" height="30" fill="#EFF6FF"/>
+    <rect x="4" y="34" width="786" height="4" fill="#DBEAFE"/>
+    <!-- Window square dots -->
+    <rect x="18" y="15" width="8" height="8" fill="#1E3A8A"/>
+    <rect x="32" y="15" width="8" height="8" fill="#2563EB"/>
+    <rect x="46" y="15" width="8" height="8" fill="#93C5FD"/>
+
+    <!-- Vertical Pixel Divider -->
+    <rect x="318" y="50" width="4" height="94" fill="#DBEAFE"/>
+
+    <!-- Pixel Segmented Language Bar Frame -->
+    <rect x="350" y="72" width="406" height="22" fill="#F8FBFF"/>
+    <rect x="350" y="72" width="406" height="2" fill="#1E3A8A"/>
+    <rect x="350" y="92" width="406" height="2" fill="#1E3A8A"/>
+    <rect x="350" y="72" width="2" height="22" fill="#1E3A8A"/>
+    <rect x="754" y="72" width="2" height="22" fill="#1E3A8A"/>
+    <rect x="354" y="76" width="16" height="14" fill="#1E3A8A"/>
+    <rect x="374" y="76" width="16" height="14" fill="#1E3A8A"/>
+    <rect x="394" y="76" width="16" height="14" fill="#1E3A8A"/>
+    <rect x="414" y="76" width="16" height="14" fill="#1E3A8A"/>
+    <rect x="434" y="76" width="16" height="14" fill="#1E3A8A"/>
+    <rect x="454" y="76" width="16" height="14" fill="#1E3A8A"/>
+    <rect x="474" y="76" width="16" height="14" fill="#1E3A8A"/>
+    <rect x="494" y="76" width="16" height="14" fill="#1E3A8A"/>
+    <rect x="514" y="76" width="16" height="14" fill="#1E3A8A"/>
+    <rect x="534" y="76" width="16" height="14" fill="#2563EB"/>
+    <rect x="554" y="76" width="16" height="14" fill="#2563EB"/>
+    <rect x="574" y="76" width="16" height="14" fill="#2563EB"/>
+    <rect x="594" y="76" width="16" height="14" fill="#3B82F6"/>
+    <rect x="614" y="76" width="16" height="14" fill="#3B82F6"/>
+    <rect x="634" y="76" width="16" height="14" fill="#3B82F6"/>
+    <rect x="654" y="76" width="16" height="14" fill="#93C5FD"/>
+    <rect x="674" y="76" width="16" height="14" fill="#93C5FD"/>
+    <rect x="694" y="76" width="16" height="14" fill="#93C5FD"/>
+    <rect x="714" y="76" width="16" height="14" fill="#DBEAFE"/>
+    <rect x="734" y="76" width="16" height="14" fill="#DBEAFE"/>
+
+    <!-- Legend pixel squares -->
+    <rect x="350" y="114" width="10" height="10" fill="#1E3A8A"/>
+    <rect x="440" y="114" width="10" height="10" fill="#2563EB"/>
+    <rect x="520" y="114" width="10" height="10" fill="#3B82F6"/>
+    <rect x="590" y="114" width="10" height="10" fill="#93C5FD"/>
+    <rect x="698" y="114" width="10" height="10" fill="#DBEAFE"/>
+  </g>
+
+  <!-- Title Text -->
+  <text x="68" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1E3A8A" letter-spacing="0.08em">STATUS.EXE — FJDAJ0419</text>
+  <text x="772" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2563EB">LV.12</text>
+
+  <!-- Left Stats -->
+  <text x="28" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748B">REPOS</text>
+  <text x="292" y="70" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#0F172A">12</text>
+
+  <text x="28" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748B">STARS</text>
+  <text x="292" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#2563EB">20</text>
+
+  <text x="28" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748B">FUEL</text>
+  <text x="292" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#1E3A8A">MOCHA MAX</text>
+
+  <!-- Right Language Bar Title & Legend -->
+  <text x="350" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1D4ED8" letter-spacing="0.06em">TECH BAR // PUBLIC REPOS</text>
+
+  <text x="366" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#334155">Python</text>
+  <text x="456" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#334155">Swift</text>
+  <text x="536" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#334155">JS</text>
+  <text x="606" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#334155">HTML/CSS</text>
+  <text x="714" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#334155">Shell</text>
+</svg>
